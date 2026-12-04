@@ -10,4 +10,4 @@
 ## Stack Teknologi
 - **Frontend:** Next.js 15 (App Router), TypeScript, Tailwind CSS, Lucide Icons
 - **Backend & Database:** Supabase (PostgreSQL, Auth, Row-Level Security RBAC, Realtime)
-- **Dual-Mode:** Otomatis terhubung ke Supabase jika `NEXT_PUBLIC_SUPABASE_URL` & `NEXT_PUBLIC_SUPABASE_ANON_KEY` diisi, dan berjalan lancar di Mode Demo Lokal sebelum env dipasang.
+- **Dual-Mode:** Otomatis terhubung ke Supabase jika `NEXT_PUBLIC_SUPABASE_URL=https://eralqdvbghxunrsklrrt.supabase.co` & `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=sb_publishable_jxnaenZ8zsUKEkI6URRtug_9Pxq8bwl` diisi, dan berjalan lancar di Mode Demo Lokal sebelum env dipasang.
